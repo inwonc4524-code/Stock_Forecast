@@ -1,7 +1,11 @@
 {
- "source_ok": 51,
+ "source_ok": 144,
  "source_none": 0,
  "fixed_last": [],
- "excluded": [],
+ "excluded": [
+  "HD현대일렉트릭 (1주)",
+  "유진로봇 (1주)",
+  "GS (1일)"
+ ],
  "no_source_markets": []
 }
