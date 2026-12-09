@@ -1,25 +1,7 @@
 {
- "source_ok": 468,
+ "source_ok": 194,
  "source_none": 0,
- "fixed_last": [
-  "베트남개발은행 (23,188.88→25,100.00)"
- ],
- "excluded": [
-  "베트남개발은행 (1일,1주,1달)",
-  "베트남산업은행 (1년)",
-  "베트남테콤은행 (1년)",
-  "호치민개발은행 (1년)",
-  "게마뎁트 그룹 (1년)",
-  "PV시추 (1년)"
- ],
- "no_source_markets": [
-  "CA",
-  "DE",
-  "ID",
-  "SG",
-  "UK"
- ],
- "vn_naver": [
-  "베트남개발은행"
- ]
+ "fixed_last": [],
+ "excluded": [],
+ "no_source_markets": []
 }
