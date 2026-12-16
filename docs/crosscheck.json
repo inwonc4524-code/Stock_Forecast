@@ -1,7 +1,10 @@
 {
- "source_ok": 51,
+ "source_ok": 144,
  "source_none": 0,
  "fixed_last": [],
- "excluded": [],
+ "excluded": [
+  "에스엠 (1달)",
+  "카카오페이 (1일)"
+ ],
  "no_source_markets": []
 }
